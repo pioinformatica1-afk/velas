@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Velas artesanales hechas a mano para crear momentos especiales.">
+  <title>Bruma | Velas artesanales</title>
+  <link rel="stylesheet" href="estilos/estilos.css">
+  
+</head>
+
+<body>
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="contenedor barra">
+      <a class="logo" href="#inicio">BRUMA.</a>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA / LLAMADO A LA ACCIÓN -->
+    <section class="portada" id="inicio">
+      <div class="contenedor portada-contenido">
+        <span class="etiqueta">HECHAS A MANO · CON AMOR</span>
+        <h1>Encendé un momento especial.</h1>
+        <p>Velas artesanales para llenar tus espacios de calma, calidez y aromas únicos.</p>
+        <a class="boton boton-claro" href="#productos">Descubrí nuestros productos</a>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO: TARJETAS DE VENTA -->
+    <section id="productos">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Encontrá tu aroma</h2>
+        <p class="bajada">Pequeños detalles que transforman cualquier ambiente. Elegí tu favorita.</p>
+
+        <div class="catalogo">
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=80" alt="Vela artesanal de color claro sobre una mesa">
+            <div class="tarjeta-contenido">
+              <h3>Vela Aurora</h3>
+              <p class="descripcion">Aroma a vainilla y coco. Ideal para acompañar tus momentos de descanso.</p>
+              <p class="precio">$ 8.500</p>
+              <a class="boton-tarjeta" href="https://wa.me/549XXXXXXXXXX?text=Hola,%20quiero%20consultar%20por%20la%20Vela%20Aurora">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1602523961358-f9f03dd557db?auto=format&fit=crop&w=700&q=80" alt="Vela aromática encendida con luz cálida">
+            <div class="tarjeta-contenido">
+              <h3>Vela Bosque</h3>
+              <p class="descripcion">Notas frescas de eucalipto y pino. Un toque natural para tu hogar.</p>
+              <p class="precio">$ 9.200</p>
+              <a class="boton-tarjeta" href="https://wa.me/549XXXXXXXXXX?text=Hola,%20quiero%20consultar%20por%20la%20Vela%20Bosque">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=700&q=80" alt="Velas decorativas artesanales">
+            <div class="tarjeta-contenido">
+              <h3>Vela Atardecer</h3>
+              <p class="descripcion">Aroma floral con un delicado fondo de jazmín. Para regalar o regalarte.</p>
+              <p class="precio">$ 10.000</p>
+              <a class="boton-tarjeta" href="https://wa.me/549XXXXXXXXXX?text=Hola,%20quiero%20consultar%20por%20la%20Vela%20Atardecer">Consultar por WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMOCIÓN -->
+    
+    <section class="banner">
+      <div class="contenedor">
+        <h2>Un regalo con luz propia</h2>
+        <p>10% de descuento en tu primera compra.</p>
+        <a class="boton boton-claro" href="#contacto">Quiero mi descuento</a>
+      </div>
+    </section>
+
+    <!-- PRESENTACIÓN DEL EMPRENDIMIENTO -->
+    <section id="nosotros">
+      <div class="contenedor sobre">
+        <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=900&q=85" alt="Detalle de velas artesanales">
+        <div class="sobre-texto">
+          <h2>Hechas despacio, para disfrutar sin apuro.</h2>
+          <p>En Bruma creamos velas artesanales en pequeños lotes, cuidando cada detalle: los aromas, los materiales y la presentación.</p>
+          <p>Queremos que cada vela convierta un instante cotidiano en un momento especial.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO, FORMULARIO Y MAPA -->
+    <section class="contacto" id="contacto">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Hablemos</h2>
+        <p class="bajada">¿Tenés una consulta o querés hacer un pedido? ¡Escribinos!</p>
+
+        <div class="contacto-contenido">
+          <div class="datos-contacto">
+            <h3>Encontranos</h3>
+            <p>📍 Necochea, Buenos Aires</p>
+            <p>📱 WhatsApp: 2262 000000</p>
+            <p>✉️ hola@brumavelas.com</p>
+            <a class="boton" href="https://wa.me/549XXXXXXXXXX">Escribir por WhatsApp</a>
+          </div>
+
+          <div class="formulario">
+            <h3>Dejanos tu mensaje</h3>
+            <!-- Este formulario es demostrativo: necesita un servicio o backend para enviar datos. -->
+            <form action="#" method="post">
+              <input type="text" name="nombre" placeholder="Tu nombre" required>
+              <input type="email" name="email" placeholder="Tu correo electrónico" required>
+              <textarea name="mensaje" placeholder="¿En qué podemos ayudarte?"></textarea>
+              <button class="boton" type="submit">Enviar mensaje</button>
+            </form>
+          </div>
+        </div>
+
+        <iframe
+          class="mapa"
+          src="https://www.google.com/maps?q=Necochea,Buenos%20Aires&output=embed"
+          title="Mapa de ubicación de Bruma en Necochea"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA Y REDES -->
+  <footer>
+    <p class="logo" style="color: #f1c9b9;">BRUMA.</p>
+    <div class="redes">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </div>
+    <p>© 2026 Bruma Velas Artesanales · Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

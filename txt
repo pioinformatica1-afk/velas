@@ -1,0 +1,21 @@
+promt
+Generá tres tarjetas HTML para un emprendimiento de velas artesanales. Utilizá article class="tarjeta", img con atributo alt, h3 para el nombre, p para la descripción, p class="precio" y un enlace con class="boton". Utilizá solamente HTML, sin JavaScript. Las clases deben coincidir con mi CSS existente. Productos: Vela Lavanda, Vela Vainilla y Vela Bosque.
+
+Dame 5 llamados a la acción
+para vender velas por WhatsApp.
+
+Máximo 6 palabras.
+Tono cercano y comercial.
+
+
+<a class="boton"
+   href="https://wa.me/5492262123456?text=Hola%20quiero%20consultar"
+   target="_blank"
+   rel="noopener noreferrer">
+
+   Escribinos por WhatsApp
+
+</a>
+
+ <form name="contacto" method="POST"
+          data-netlify="true">
